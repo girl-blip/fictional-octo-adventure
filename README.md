@@ -1,2 +1,10 @@
-# fictional-octo-adventure
-A website that teaches people how to decide, code and hack into websites as well as authentication 
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Euthacrine</title>
+</head>
+<body>
+  <h1>Become a tech genius </h1>
+  <p>This is my app on GitHub.</p>
+</body>
+</html>
